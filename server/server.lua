@@ -240,7 +240,7 @@ RSGCore.Functions.CreateCallback('rsg-hotair:server:openStorage', function(sourc
         local entity = NetworkGetEntityFromNetworkId(data.netId)
         if not DoesEntityExist(entity) or not IsNearEntity(src, entity, Config.TargetDistance + 2.0) then
             print(string.format('^1[rsg-hotair]^0 openStorage: %d failed the entity/distance check (netId=%s)', src, tostring(data.netId)))
-            cb(false, 'You are too far from the balloon.')
+            cb(false, locale('error.too_far_from_balloon'))
             return
         end
     end

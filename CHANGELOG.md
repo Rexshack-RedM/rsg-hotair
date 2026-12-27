@@ -2,6 +2,11 @@
 
 All notable changes to rsg-hotair. Newest first.
 
+## 3.0.1
+
+### Fixed
+- The "too far from the balloon" message for the storage is translated instead of always English.
+
 ## 3.0.0
 
 ### Documentation

@@ -43,7 +43,7 @@
 
 ## Technical reference
 
-Generated from the source of **rsg-hotair 3.0.0**. Names, arguments and defaults below are read straight from the code.
+Generated from the source of **rsg-hotair 3.0.1**. Names, arguments and defaults below are read straight from the code.
 
 ### Dependencies
 
